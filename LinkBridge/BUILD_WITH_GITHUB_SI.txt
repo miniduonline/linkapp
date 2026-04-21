@@ -1,0 +1,14 @@
+GitHub account එකක් තියෙනවා නම් Android Studio නැතිව APK build කරගන්න පුළුවන්.
+
+Steps:
+1. මේ project එක unzip කරන්න.
+2. GitHub repository එකක් create කරන්න.
+3. මේ files ඒ repo එකට upload කරන්න.
+4. GitHub එකේ Actions tab open කරන්න.
+5. 'Build APK' workflow එක select කරලා 'Run workflow' click කරන්න.
+6. build complete උනාම Artifacts section එකෙන් 'LinkBridge-debug-apk' download කරන්න.
+7. unzip කරලා app-debug.apk install කරන්න.
+
+Note:
+- Phone එකේ Unknown Apps install permission enable කරන්න.
+- මෙ project එක debug APK build කරනවා.
